@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.34526.175
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "JM_Symbol", "JM_Symbol\JM_Symbol.vcxproj", "{EACA7B06-FE72-40CD-B22F-053EDCE23D56}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EACA7B06-FE72-40CD-B22F-053EDCE23D56}.Debug|x64.ActiveCfg = Debug|x64
+		{EACA7B06-FE72-40CD-B22F-053EDCE23D56}.Debug|x64.Build.0 = Debug|x64
+		{EACA7B06-FE72-40CD-B22F-053EDCE23D56}.Release|x64.ActiveCfg = Release|x64
+		{EACA7B06-FE72-40CD-B22F-053EDCE23D56}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81318B04-AA74-4B35-AF14-23B700733751}
+	EndGlobalSection
+EndGlobal

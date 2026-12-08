@@ -1,0 +1,166 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="JM_ParaEngine">
+      <UniqueIdentifier>{a98d6147-2b6d-4860-a030-af15fc56ebdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_ParaEngine\EntityEngine">
+      <UniqueIdentifier>{e27b8b55-8e81-479a-bcba-eefc74e1bc0c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_ParaEngine\Class">
+      <UniqueIdentifier>{27db5bb7-27bb-40dd-b30b-2cc8deafda18}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_ParaEngine\Dlg">
+      <UniqueIdentifier>{03e83de8-6c0a-48ba-8d85-a274e0a39cae}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_ParaEngine\Cmd">
+      <UniqueIdentifier>{d09fd43d-575b-45d1-bec4-73a8276c5f9f}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="rxentrypoint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JM_PartsLibrary.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaRect.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaHexagon.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaCircle.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaLine.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaPolyline.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaHatch.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaArc.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaEllipse.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaEllipseArc.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JMParaSpline.cpp">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClCompile>
+    <ClCompile Include="JM_ParaEngine.cpp">
+      <Filter>JM_ParaEngine\Class</Filter>
+    </ClCompile>
+    <ClCompile Include="CPartLibPalette.cpp">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClCompile>
+    <ClCompile Include="CPartLibPaletteChild.cpp">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClCompile>
+    <ClCompile Include="JMPartLibCmd.cpp">
+      <Filter>JM_ParaEngine\Cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="CPartLibPaletteSet.cpp">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClCompile>
+    <ClCompile Include="CPartLibDlg.cpp">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="JM_PartsLibrary.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="res\JM_PartsLibrary.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaRect.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaHexagon.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaCircle.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaLine.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaPolyline.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaArc.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaHatch.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaEllipse.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaEllipseArc.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JMParaSpline.h">
+      <Filter>JM_ParaEngine\EntityEngine</Filter>
+    </ClInclude>
+    <ClInclude Include="JM_ParaEngine.h">
+      <Filter>JM_ParaEngine\Class</Filter>
+    </ClInclude>
+    <ClInclude Include="CPartLibPalette.h">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClInclude>
+    <ClInclude Include="CPartLibPaletteChild.h">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClInclude>
+    <ClInclude Include="JMPartLibCmd.h">
+      <Filter>JM_ParaEngine\Cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="CPartLibPaletteSet.h">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClInclude>
+    <ClInclude Include="CPartLibDlg.h">
+      <Filter>JM_ParaEngine\Dlg</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="JM_PartsLibrary.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+</Project>

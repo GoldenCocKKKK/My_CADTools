@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="JM_Frame">
+      <UniqueIdentifier>{1625b8e0-8134-421e-b8c5-d58b2e118bed}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_Frame\Cmd">
+      <UniqueIdentifier>{009ce9eb-cf60-4fbf-b371-0f22893f549c}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_Frame\Dlg">
+      <UniqueIdentifier>{986fe12d-34f0-4c3f-8e43-8f9e5cb87e85}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_Frame\Edit">
+      <UniqueIdentifier>{3ddd5c70-4ff1-4be1-9e28-f5265862b0d2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_SymbolBase">
+      <UniqueIdentifier>{171add46-5eae-4b9e-a2fe-74e7af26253e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_Frame\DocData">
+      <UniqueIdentifier>{52acb3ce-c4be-49a4-8944-0f0ea083244e}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_Frame\Class">
+      <UniqueIdentifier>{a5085487-3b0c-49d1-9851-1d255d4c4f82}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="JM_SymbolBase\Class">
+      <UniqueIdentifier>{e6c9799b-63f0-4a79-bd2c-51dfa15d3cb8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="pch.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="rxentrypoint.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JM_FrameEnvironment.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="helloworld.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="JMFrameCmd.cpp">
+      <Filter>JM_Frame\Cmd</Filter>
+    </ClCompile>
+    <ClCompile Include="CFrameInitDlg.cpp">
+      <Filter>JM_Frame\Dlg</Filter>
+    </ClCompile>
+    <ClCompile Include="JMFrameEditor.cpp">
+      <Filter>JM_Frame\Edit</Filter>
+    </ClCompile>
+    <ClCompile Include="JMDataBase.cpp">
+      <Filter>JM_Frame\Class</Filter>
+    </ClCompile>
+    <ClCompile Include="JMFrame.cpp">
+      <Filter>JM_Frame\Class</Filter>
+    </ClCompile>
+    <ClCompile Include="CDocData.cpp">
+      <Filter>JM_Frame\DocData</Filter>
+    </ClCompile>
+    <ClCompile Include="JMSymbolBase.cpp">
+      <Filter>JM_SymbolBase\Class</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="JM_FrameEnvironment.def">
+      <Filter>Source Files</Filter>
+    </None>
+    <None Include="res\JM_FrameEnvironment.rc2">
+      <Filter>Resource Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="pch.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="framework.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="targetver.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="Resource.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="helloworld.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="JMFrameCmd.h">
+      <Filter>JM_Frame\Cmd</Filter>
+    </ClInclude>
+    <ClInclude Include="CFrameInitDlg.h">
+      <Filter>JM_Frame\Dlg</Filter>
+    </ClInclude>
+    <ClInclude Include="JM_FrameEnvironmentExp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="JMFrameEditor.h">
+      <Filter>JM_Frame\Edit</Filter>
+    </ClInclude>
+    <ClInclude Include="JMDataBase.h">
+      <Filter>JM_Frame\Class</Filter>
+    </ClInclude>
+    <ClInclude Include="JMFrame.h">
+      <Filter>JM_Frame\Class</Filter>
+    </ClInclude>
+    <ClInclude Include="CDocData.h">
+      <Filter>JM_Frame\DocData</Filter>
+    </ClInclude>
+    <ClInclude Include="JMSymbolBase.h">
+      <Filter>JM_SymbolBase\Class</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="JM_FrameEnvironment.rc">
+      <Filter>Resource Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="res\CANCEL.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+    <Image Include="res\OK.ico">
+      <Filter>Resource Files</Filter>
+    </Image>
+  </ItemGroup>
+</Project>

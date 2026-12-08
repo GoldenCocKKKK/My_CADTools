@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+VisualStudioVersion = 15.0.34526.175
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "JM_FrameEnvironment", "JM_FrameEnvironment\JM_FrameEnvironment.vcxproj", "{95B2A313-7BDB-44F4-A9A6-648BA482ACAC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|x64 = Debug|x64
+		Release|x64 = Release|x64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{95B2A313-7BDB-44F4-A9A6-648BA482ACAC}.Debug|x64.ActiveCfg = Debug|x64
+		{95B2A313-7BDB-44F4-A9A6-648BA482ACAC}.Debug|x64.Build.0 = Debug|x64
+		{95B2A313-7BDB-44F4-A9A6-648BA482ACAC}.Release|x64.ActiveCfg = Release|x64
+		{95B2A313-7BDB-44F4-A9A6-648BA482ACAC}.Release|x64.Build.0 = Release|x64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F7B656A3-06EF-4CF5-8E4C-74767B91967A}
+	EndGlobalSection
+EndGlobal
