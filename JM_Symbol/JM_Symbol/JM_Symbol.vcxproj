@@ -40,11 +40,11 @@
   </ImportGroup>
   <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    <Import Project="$(UserRootDir)\zrx2025.props" />
+    <Import Project="$(UserRootDir)\zrx2026.props" />
   </ImportGroup>
   <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
     <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
-    <Import Project="$(UserRootDir)\zrx2025.props" />
+    <Import Project="$(UserRootDir)\zrx2026.props" />
   </ImportGroup>
   <PropertyGroup Label="UserMacros" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
@@ -64,12 +64,12 @@
       <PreprocessorDefinitions>_WINDOWS;_AFXEXT;JM_SymbolExport;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
       <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
-      <AdditionalIncludeDirectories>..\..\JM_CommonAPI\JM_CommonAPI;..\..\JM_FrameEnvironment\JM_FrameEnvironment;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\..\JM_CommonAPI\JM_CommonAPI;..\..\JM_FrameEnvironment\JM_FrameEnvironment;..\..\ZWCAD_2026_ZRXSDK\inc;..\..\ZWCAD_2026_ZRXSDK\arxport\inc;..\..\ZWCAD_2026_ZRXSDK\arxport\inc-x64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
       <ModuleDefinitionFile>.\JM_Symbol.def</ModuleDefinitionFile>
-      <AdditionalLibraryDirectories>..\..\libs\debug;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>..\..\libs\debug;..\..\ZWCAD_2026_ZRXSDK\arxport\lib-x64;..\..\ZWCAD_2026_ZRXSDK\lib-x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <AdditionalDependencies>JM_CommonAPI.lib;JM_FrameEnvironment.lib;%(AdditionalDependencies)</AdditionalDependencies>
       <ImportLibrary>..\..\libs\debug\$(TargetName).lib</ImportLibrary>
     </Link>
@@ -93,7 +93,7 @@
       <SDLCheck>true</SDLCheck>
       <PreprocessorDefinitions>_WINDOWS;NDEBUG;_AFXEXT;JM_SymbolExport;%(PreprocessorDefinitions)</PreprocessorDefinitions>
       <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
-      <AdditionalIncludeDirectories>..\..\JM_CommonAPI\JM_CommonAPI;..\..\JM_FrameEnvironment\JM_FrameEnvironment;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalIncludeDirectories>..\..\JM_CommonAPI\JM_CommonAPI;..\..\JM_FrameEnvironment\JM_FrameEnvironment;..\..\ZWCAD_2026_ZRXSDK\inc;..\..\ZWCAD_2026_ZRXSDK\arxport\inc;..\..\ZWCAD_2026_ZRXSDK\arxport\inc-x64;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
     </ClCompile>
     <Link>
       <SubSystem>Windows</SubSystem>
@@ -101,7 +101,7 @@
       <OptimizeReferences>true</OptimizeReferences>
       <ModuleDefinitionFile>.\JM_Symbol.def</ModuleDefinitionFile>
       <AdditionalDependencies>JM_CommonAPI.lib;JM_FrameEnvironment.lib;%(AdditionalDependencies)</AdditionalDependencies>
-      <AdditionalLibraryDirectories>..\..\libs\release;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalLibraryDirectories>..\..\libs\release;..\..\ZWCAD_2026_ZRXSDK\arxport\lib-x64;..\..\ZWCAD_2026_ZRXSDK\lib-x64;%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
       <ImportLibrary>..\..\libs\release\$(TargetName).lib</ImportLibrary>
     </Link>
     <Midl>
