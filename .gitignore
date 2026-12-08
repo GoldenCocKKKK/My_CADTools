@@ -1,0 +1,48 @@
+# Visual Studio user-specific / cache
+.vs/
+**/.vs/
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.sdf
+*.opensdf
+*.ncb
+*.aps
+*.suo
+*.cache
+ipch/
+*.ipch
+
+# Build output root (this project puts all intermediate + binaries in Out/)
+Out/
+**/Out/
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+x64/
+x86/
+[Ww]in32/
+
+# Compiler / intermediate artifacts
+*.obj
+*.pch
+*.tlog
+*.idb
+*.ilk
+*.pdb
+*.log
+*.lastbuildstate
+*.unsuccessfulbuild
+*.Up2date
+*.res
+*.tmp
+
+# OS / editor noise
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+*.swp
+*~
